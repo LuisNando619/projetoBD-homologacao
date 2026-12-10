@@ -3,8 +3,8 @@
 Projeto desenvolvido como entrega para a segunda nota da disciplina **Banco de Dados 2**, implementando um pipeline de **ETL em tempo real (Near Real-Time)** entre um ambiente transacional (OLTP) e um Data Mart dimensional (OLAP) no **PostgreSQL**.
 
 ## Integrantes
-* **[Nome Completo do Integrante 1]**
-* **[Nome Completo do Integrante 2]** *(remover se for individual)*
+* **[Luís Fernando]**
+* **[Bianca Nery]** *(remover se for individual)*
 
 **Instituição:** [Nome da Faculdade/Universidade]  
 **Disciplina:** Banco de Dados 2  
