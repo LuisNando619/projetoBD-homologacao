@@ -4,7 +4,7 @@ Projeto desenvolvido como entrega para a segunda nota da disciplina **Banco de D
 
 ## Integrantes
 * **[Luís Fernando]**
-* **[Bianca Nery]** *(remover se for individual)*
+* **[Bianca Nery]** 
 
 **Instituição:** [Nome da Faculdade/Universidade]  
 **Disciplina:** Banco de Dados 2  
