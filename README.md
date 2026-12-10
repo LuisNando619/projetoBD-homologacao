@@ -6,7 +6,7 @@ Projeto desenvolvido como entrega para a segunda nota da disciplina **Banco de D
 * **[Luís Fernando]**
 * **[Bianca Nery]** 
 
-**Instituição:** [Nome da Faculdade/Universidade]  
+**Instituição:** [UNIESP]  
 **Disciplina:** Banco de Dados 2  
 **SGBD:** PostgreSQL (testado via DBeaver)
 
